@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "피싱다이어리",
+    "slug": "sea-tide-mvp",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "web": {
+      "name": "피싱다이어리",
+      "shortName": "피싱다이어리",
+      "themeColor": "#0B2239",
+      "backgroundColor": "#F1F3F5"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "현재 위치에서 가장 가까운 출조지를 찾기 위해 위치 권한이 필요합니다."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "출조 기록에 사진을 추가하기 위해 사진 보관함 접근 권한이 필요합니다.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}

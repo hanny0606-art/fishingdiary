@@ -1,0 +1,9 @@
+
+> sea-tide-mvp@0.1.0 web
+> expo start --web --port 8081
+
+env: load .env
+env: export EXPO_PUBLIC_CURRENT_API_KEY EXPO_PUBLIC_FISHING_INDEX_API_KEY EXPO_PUBLIC_KHOA_API_KEY EXPO_PUBLIC_KMA_API_KEY EXPO_PUBLIC_KMA_MID_API_KEY EXPO_PUBLIC_WAVE_API_KEY
+Starting project at C:\Users\KNOX\Documents\ChatGPT\New project\mobile
+› Port 8081 is being used by another process
+› Skipping dev server
